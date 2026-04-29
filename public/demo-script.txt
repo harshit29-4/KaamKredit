@@ -1,0 +1,95 @@
+KAAMKREDIT — 5-MINUTE RECRUITER DEMO SCRIPT
+============================================
+
+OPENING (30 sec):
+
+"This is KaamKredit — earned wage access for gig workers
+in India. The problem: 300 million gig workers earn daily
+but can't get formal credit. Banks need salary slips they
+don't have. BNPL apps need CIBIL scores they don't have.
+So they borrow from moneylenders at 72% annually.
+KaamKredit uses their UPI transaction history instead."
+
+
+DEMO FLOW (3 min):
+
+1. Open app → select Hindi → show value prop screen
+   SAY: "First screen is language selection — before we
+   ask for anything. Our user may not read English."
+
+2. Enter raju@ybl → show consent screen
+   SAY: "One field. We match it against their UPI history
+   via the Account Aggregator framework — no passwords,
+   no Aadhaar, no branch visit."
+
+3. Watch scanning animation → score reveal
+   SAY: "The score is built from 5 components — consistency,
+   gig payout ratio, recency, expense ratio, repayment history.
+   Each one maps to a real underwriting principle."
+
+4. Show offer screen (Raju — ₹4,500 Gold tier)
+   SAY: "Repayment is via UPI AutoPay on the next Swiggy
+   payout. They don't have to remember anything."
+
+5. Switch to Meena via DemoSwitcher
+   SAY: "Meena is a domestic worker — employer transfers,
+   not gig payouts. Lower payout ratio score, smaller offer,
+   higher rate. The engine treats each income type differently."
+
+6. Show nudge panel
+   SAY: "The behavioral layer — 'good day' nudge fires when
+   today's income is 20% above daily average. Asks to save
+   15%. This is the feature that drives retention."
+
+
+RECRUITER QUESTION — "How does your scoring work?":
+
+"Five components. Consistency at 35% weight — I use
+coefficient of variation on weekly inflows, not just
+average. Gig payout ratio at 25% — tagged merchant
+detection. Recency at 25% — exponential decay so last
+month matters twice as much as 6 months ago. Expense
+ratio at 10%, repayment history at 5% with a default
+of 100 for new users — benefit of the doubt."
+
+
+RECRUITER QUESTION — "What's the business model?":
+
+"Interest income on micro-loans — 16 to 30% annual
+depending on tier. Unit economics work because
+acquisition cost is near-zero (UPI ID entry, no KYC
+documents), servicing cost is near-zero (AutoPay),
+and the data advantage compounds — every repayment
+cycle improves the score, so repeat loans are larger
+and cheaper."
+
+
+RECRUITER QUESTION — "What would you build next?":
+
+"Three things. First, real Account Aggregator integration
+via Setu or Finvu — the consent flow is simulated here
+but the data model is production-ready. Second, a savings
+product — the 'good day save' nudge already identifies
+the right moment, I just need a partner bank for the
+sweep account. Third, Hindi voice onboarding — our users
+are low-literacy, and the entire flow should work with
+voice input on a ₹7,000 Android phone."
+
+
+CLOSING (30 sec):
+
+"This is an MVP — the AA integration would use Finvu or
+Setu in production, AutoPay would go through Razorpay,
+and lending capital would come from an NBFC partner.
+What I wanted to demonstrate is that the product thinking
+and credit logic are sound — not just that I can build forms."
+
+
+PERSONA QUICK REFERENCE:
+┌──────────────┬───────────┬──────────┬────────────┐
+│ UPI ID       │ Name      │ Score    │ Offer      │
+├──────────────┼───────────┼──────────┼────────────┤
+│ raju@ybl     │ Raju      │ ~74      │ ₹4,500     │
+│ meena@paytm  │ Meena     │ ~51      │ ₹1,500     │
+│ vikram@upi   │ Vikram    │ ~81      │ ₹7,000     │
+└──────────────┴───────────┴──────────┴────────────┘
